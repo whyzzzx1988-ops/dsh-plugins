@@ -2,15 +2,15 @@
   "devices": [
     {
       "arch": "x64",
-      "dshVersion": "0.2.2-rc.5",
+      "dshVersion": "0.3.0-rc.5",
       "id": "dev-af93a810ab525e80",
-      "lastCommit": "a15a5d91f902f57de70baf43d52499c31e723dab",
-      "lastResult": "no-changes",
-      "lastSyncAt": "2026-11-27T06:14:38.724Z",
+      "lastCommit": "6967a55e5c28a6dd584611e92e7e4fe0232963e7",
+      "lastResult": "ok",
+      "lastSyncAt": "2026-12-24T15:05:24.089Z",
       "name": "wanghuayu",
       "platform": "win32",
       "pluginVersion": "0.3.2",
-      "updatedAt": "2026-11-27T06:14:38.724Z"
+      "updatedAt": "2026-12-24T15:05:24.089Z"
     }
   ],
   "generator": {
@@ -20,9 +20,9 @@
   "migratedFrom": 1,
   "profiles": {
     "desktop": {
-      "pluginCount": 76
+      "pluginCount": 92
     }
   },
   "schemaVersion": 2,
-  "updatedAt": "2026-11-27T06:14:38.724Z"
+  "updatedAt": "2026-12-24T15:05:24.089Z"
 }

@@ -137,7 +137,7 @@ node scripts/quark-drive.cjs saveas --url <URL> [--fid-list <FIDS>] [--to-pdir-p
 > **重要（面向 AI agent）**：`--to-pdir-path` 和 `--to-pdir-fid` 均为选填参数。当用户没有明确指定转存到哪个目录时，**严禁自行补充 `"0"`、`"根目录"` 或任何值**，必须省略这些参数。只有当用户明确说"保存到根目录"或提供了具体的目录 FID/路径时，才传入对应参数。`"0"` 代表根目录。
 >
 > **指定目录的处理流程**：当用户指定了转存目标目录（如"保存到 XX 文件夹"）时，agent **必须**按以下步骤执行：
-> 1. 先阅读搜索命令文档（[references/file-search.md](references/file-search.md)），调用 `search` 命令搜索该目录
+> 1. 先阅读搜索命令文档（[references/file-search.md](file-search.md)），调用 `search` 命令搜索该目录
 > 2. 从搜索结果中找到目标目录的 `fid`
 > 3. 将该 `fid` 作为 `--to-pdir-fid` 参数传入 `saveas` 命令
 > 4. 如果搜索不到该目录，则**不传** `--to-pdir-fid` 和 `--to-pdir-path`，走 CLI 内部默认逻辑，并告知用户未找到指定目录、文件已转存到默认位置
