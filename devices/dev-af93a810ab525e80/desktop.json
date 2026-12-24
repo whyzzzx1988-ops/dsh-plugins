@@ -1,5 +1,5 @@
 {
-  "baseCommit": "8e7be44ed5cdfc495f676520ff19b4de5504d14f",
+  "baseCommit": "de171a3be3c667e3803313c4d7ae5621a59d5074",
   "device": {
     "arch": "x64",
     "dshVersion": "0.3.0-rc.5",
@@ -19,7 +19,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.2.2",
       "versionPolicy": "track"
@@ -34,7 +34,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.2.0",
       "versionPolicy": "track"
@@ -49,7 +49,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.1.5",
       "versionPolicy": "track"
@@ -64,7 +64,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.4.33",
       "versionPolicy": "track"
@@ -79,7 +79,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.4.33",
       "versionPolicy": "track"
@@ -94,7 +94,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "5.10.17",
       "versionPolicy": "track"
@@ -109,13 +109,13 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.25.6",
       "versionPolicy": "track"
     },
     "@michengai/dsh-agency-agents": {
-      "enabled": false,
+      "enabled": true,
       "id": "@michengai/dsh-agency-agents",
       "installSpec": "@michengai/dsh-agency-agents@1.6.3",
       "origin": "npm",
@@ -124,7 +124,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.6.3",
       "versionPolicy": "track"
@@ -139,7 +139,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.10.3",
       "versionPolicy": "track"
@@ -154,7 +154,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.2.1",
       "versionPolicy": "track"
@@ -169,7 +169,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.5.0",
       "versionPolicy": "track"
@@ -184,7 +184,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.0.23",
       "versionPolicy": "track"
@@ -199,7 +199,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.1.9",
       "versionPolicy": "track"
@@ -214,7 +214,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "2.4.25",
       "versionPolicy": "track"
@@ -229,7 +229,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.0.22",
       "versionPolicy": "track"
@@ -244,7 +244,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.0.20",
       "versionPolicy": "track"
@@ -259,7 +259,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.5.20",
       "versionPolicy": "track"
@@ -274,7 +274,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.9.37",
       "versionPolicy": "track"
@@ -289,7 +289,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.1.34",
       "versionPolicy": "track"
@@ -304,7 +304,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.5.136",
       "versionPolicy": "track"
@@ -319,7 +319,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.10.1",
       "versionPolicy": "track"
@@ -334,7 +334,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "2.5.2",
       "versionPolicy": "track"
@@ -349,7 +349,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.3.0",
       "versionPolicy": "track"
@@ -364,7 +364,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "5.14.1",
       "versionPolicy": "track"
@@ -379,7 +379,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "2.2.0",
       "versionPolicy": "track"
@@ -394,7 +394,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "26.12.6",
       "versionPolicy": "track"
@@ -409,7 +409,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.1.219",
       "versionPolicy": "track"
@@ -424,7 +424,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.0.0",
       "versionPolicy": "track"
@@ -439,7 +439,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.2.18",
       "versionPolicy": "track"
@@ -454,7 +454,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.6.12",
       "versionPolicy": "track"
@@ -469,7 +469,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.6.194",
       "versionPolicy": "track"
@@ -484,7 +484,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.1.0",
       "versionPolicy": "track"
@@ -499,7 +499,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.2.1",
       "versionPolicy": "track"
@@ -514,7 +514,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.7.2",
       "versionPolicy": "track"
@@ -529,7 +529,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "2.5.21",
       "versionPolicy": "track"
@@ -544,7 +544,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.36.0",
       "versionPolicy": "track"
@@ -559,7 +559,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "2.5.4",
       "versionPolicy": "track"
@@ -574,7 +574,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "3.0.6",
       "versionPolicy": "track"
@@ -589,7 +589,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.0.4",
       "versionPolicy": "track"
@@ -604,7 +604,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.23.5",
       "versionPolicy": "track"
@@ -619,7 +619,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "2.0.6",
       "versionPolicy": "track"
@@ -634,7 +634,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.7.2",
       "versionPolicy": "track"
@@ -649,7 +649,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "5.43.1",
       "versionPolicy": "track"
@@ -664,7 +664,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.9.3",
       "versionPolicy": "track"
@@ -679,7 +679,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.0.21",
       "versionPolicy": "track"
@@ -694,7 +694,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "2.10.2",
       "versionPolicy": "track"
@@ -709,7 +709,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.5.2",
       "versionPolicy": "track"
@@ -724,7 +724,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.17.3",
       "versionPolicy": "track"
@@ -739,7 +739,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.1.13",
       "versionPolicy": "track"
@@ -754,7 +754,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.7.24",
       "versionPolicy": "track"
@@ -769,7 +769,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.4.4",
       "versionPolicy": "track"
@@ -784,7 +784,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.3.2",
       "versionPolicy": "track"
@@ -799,7 +799,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.4.7",
       "versionPolicy": "track"
@@ -814,7 +814,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.0.0",
       "versionPolicy": "track"
@@ -829,7 +829,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.2.7",
       "versionPolicy": "track"
@@ -844,7 +844,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.1.22",
       "versionPolicy": "track"
@@ -859,7 +859,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.14.1",
       "versionPolicy": "track"
@@ -874,7 +874,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.7.1",
       "versionPolicy": "track"
@@ -889,7 +889,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "2.7.2",
       "versionPolicy": "track"
@@ -904,7 +904,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.0.3",
       "versionPolicy": "track"
@@ -919,7 +919,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.5.221",
       "versionPolicy": "track"
@@ -934,7 +934,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.6.0",
       "versionPolicy": "track"
@@ -949,7 +949,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.12.0",
       "versionPolicy": "track"
@@ -964,7 +964,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.2.6",
       "versionPolicy": "track"
@@ -979,7 +979,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "5.10.85",
       "versionPolicy": "track"
@@ -994,7 +994,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.4.14",
       "versionPolicy": "track"
@@ -1009,7 +1009,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "2.6.0",
       "versionPolicy": "track"
@@ -1024,7 +1024,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "3.4.1",
       "versionPolicy": "track"
@@ -1039,7 +1039,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "2.13.4",
       "versionPolicy": "track"
@@ -1054,7 +1054,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.1.12",
       "versionPolicy": "track"
@@ -1069,7 +1069,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.3.2",
       "versionPolicy": "track"
@@ -1084,7 +1084,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.1.5",
       "versionPolicy": "track"
@@ -1099,7 +1099,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.1.12",
       "versionPolicy": "track"
@@ -1114,7 +1114,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.14.0",
       "versionPolicy": "track"
@@ -1129,7 +1129,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.9.5",
       "versionPolicy": "track"
@@ -1144,7 +1144,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.7.2",
       "versionPolicy": "track"
@@ -1159,7 +1159,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.14.0",
       "versionPolicy": "track"
@@ -1174,7 +1174,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.1.9",
       "versionPolicy": "track"
@@ -1189,7 +1189,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.1.35",
       "versionPolicy": "track"
@@ -1204,7 +1204,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.2.2",
       "versionPolicy": "track"
@@ -1219,7 +1219,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "2.3.2",
       "versionPolicy": "track"
@@ -1234,7 +1234,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.17.0",
       "versionPolicy": "track"
@@ -1249,7 +1249,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.3.18",
       "versionPolicy": "track"
@@ -1264,7 +1264,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.8.2",
       "versionPolicy": "track"
@@ -1279,7 +1279,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.17.20",
       "versionPolicy": "track"
@@ -1294,7 +1294,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.1.4",
       "versionPolicy": "track"
@@ -1309,7 +1309,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "3.7.0",
       "versionPolicy": "track"
@@ -1324,7 +1324,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.6.7",
       "versionPolicy": "track"
@@ -1339,7 +1339,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.8.0",
       "versionPolicy": "track"
@@ -1354,7 +1354,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.3.4",
       "versionPolicy": "track"
@@ -1369,7 +1369,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "0.9.2",
       "versionPolicy": "track"
@@ -1384,7 +1384,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-24T15:13:19.720Z",
+      "updatedAt": "2026-12-24T15:18:44.532Z",
       "updatedBy": "dev-af93a810ab525e80",
       "version": "1.88.8",
       "versionPolicy": "track"
@@ -1439,1010 +1439,1010 @@
       "files": 2,
       "hash": "69ad9581e8f48def36d48fe0a2087f06f22fed687be16003dca0a0af23789e88",
       "name": "agent-browser",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "anyaudio-clipbay-quickstart": {
       "files": 2,
       "hash": "5884303003ec43c7c9dcae3b26b81b8d3f08428c5745bf801c27b96c2d492e40",
       "name": "anyaudio-clipbay-quickstart",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "arch-contract-drift-and-baseline-recheck": {
       "files": 1,
       "hash": "00470674e4356b5b6f4218c64bcef5916632062a2f45848589fee777279f95dc",
       "name": "arch-contract-drift-and-baseline-recheck",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "arch-design-non-author-review-and-unblock": {
       "files": 1,
       "hash": "544709ffb006f9b7ef885193b031cb71a5a07f8289b6b31b3d8487fb068bbaec",
       "name": "arch-design-non-author-review-and-unblock",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "arch-review-revert-and-transplant-port": {
       "files": 1,
       "hash": "3e3967c23a2bd929f0003adc254bdfafbd137ee0b260c6acb417b30937cc6170",
       "name": "arch-review-revert-and-transplant-port",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "arch-review-verification-suite-mutation-and-diff-scope": {
       "files": 1,
       "hash": "475e9c0e51b8a52ad144d994777f300119dbdeb32122cce9f5910f9552c400bf",
       "name": "arch-review-verification-suite-mutation-and-diff-scope",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "arch-verification-only-card-tier-and-preexisting-triage": {
       "files": 1,
       "hash": "502de175c4130b04c854ba7b372b51b8fe7acc4d6c6b6915fc9120641438d68f",
       "name": "arch-verification-only-card-tier-and-preexisting-triage",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "architect-stale-design-reevaluation": {
       "files": 2,
       "hash": "babbfecf68cae6579d8049cf048a9beb6a1a076fea8e2b2ae474f60bef9e3017",
       "name": "architect-stale-design-reevaluation",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "bailian-cli": {
       "files": 29,
       "hash": "0f1016d9ab6ae7a6038960d421ac4f6966ff67b05a7274c9d2308a42c8fa83cc",
       "name": "bailian-cli",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "bailian-docs-llm-wiki": {
       "files": 847,
       "hash": "12a4374115630639fb5433f0816d858a4c3e78f23c425074cdead9bc76fb2237",
       "name": "bailian-docs-llm-wiki",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "bailian-finetune": {
       "files": 6,
       "hash": "87d0f4a6e7f766321e2bcec740aa1728a5febc1b7e01617d3a500d9778bd4995",
       "name": "bailian-finetune",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "bailian-gen": {
       "files": 9,
       "hash": "baf67f0f207ff3af6910abf351edae7a20c60c73834689879c05dce55807ace4",
       "name": "bailian-gen",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "bailian-managed-agent": {
       "files": 4,
       "hash": "f3bab6a54aab9d811a57f6dad407ef370972d4740ef8739e6f0fd0c73c7e2314",
       "name": "bailian-managed-agent",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "bailian-model-recommend": {
       "files": 7,
       "hash": "c7d7722f34daab99275eeafb56cfa75997b05deb2f4c45ebb83f91abb1dbfc82",
       "name": "bailian-model-recommend",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "bailian-protocol": {
       "files": 6,
       "hash": "afc12a9b60a0c67ef157f99d3290e0887c7f19a260a904a33063dfeb851fba94",
       "name": "bailian-protocol",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "bailian-sandbox": {
       "files": 5,
       "hash": "17119c654b92cb0eafa6f8a129a82220c53587ae300be30c52df05705fc0da12",
       "name": "bailian-sandbox",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "bailian-train-deploy": {
       "files": 11,
       "hash": "80923159862329bb608d47591a47290f54bb43c59c8726e968325b15cc4f7c45",
       "name": "bailian-train-deploy",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "bailian-web-search": {
       "files": 2,
       "hash": "5c13d88042120adff8b7af16826f15d83054ade0b66618012d595f034055e750",
       "name": "bailian-web-search",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "coaligne-workflow": {
       "files": 2,
       "hash": "d5671f85a70b9fef55226c6f4fa4b3a9f76e6e2929c7b1208839feb941ab0241",
       "name": "coaligne-workflow",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "compose-one-command-startup": {
       "files": 2,
       "hash": "c193e883cfca8207884dbaa2e5ec5a910019425529ec77b66682590dfe25c9c5",
       "name": "compose-one-command-startup",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "deepseek-harness-plugin-creator": {
       "files": 35,
       "hash": "aa5341860c8c391b6b30d50b2b20505b60b21a162838cf3307a7abcc9d86a619",
       "name": "deepseek-harness-plugin-creator",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "deployed-service-branch-mismatch-bug-triage": {
       "files": 1,
       "hash": "633c49e457ab12beac5fee644fa8ee8c0626605ff902f759895f8be79f15730f",
       "name": "deployed-service-branch-mismatch-bug-triage",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dev-audit-write-failure-failclosed": {
       "files": 1,
       "hash": "d533ccfcd7924a39c6cb78fc99123a239a1c72c9d56db3b087d51189b2941623",
       "name": "dev-audit-write-failure-failclosed",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dev-changes-requested-fix-round": {
       "files": 1,
       "hash": "c3a280853569f1a8110b2ebb93b2e88649c9c8ff194cc9ee97b9255670e09cd7",
       "name": "dev-changes-requested-fix-round",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dev-concurrency-bug-repro-negative-control": {
       "files": 1,
       "hash": "4937961ffe451bb710e89ea861c8dbc45a5a825997beeff5dcbb6f8156b3ab79",
       "name": "dev-concurrency-bug-repro-negative-control",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dev-contract-drift-revert-and-port": {
       "files": 1,
       "hash": "770ed7f771dac45cdf8ce74613197e953db7e9baf19bf6402774880b95779e06",
       "name": "dev-contract-drift-revert-and-port",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dev-false-premise-card-verification": {
       "files": 1,
       "hash": "46342a0f90877d9f6fe5f637c6d3537616ddb408e143daddf189d102bc7138ee",
       "name": "dev-false-premise-card-verification",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dev-metadata-field-silent-noop-fix": {
       "files": 1,
       "hash": "066ef0ecef972e29ae0ac269ea0b54a804912623d6b505a756e34fb7bb2a7988",
       "name": "dev-metadata-field-silent-noop-fix",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dev-multistep-case-missing-cookie-401": {
       "files": 1,
       "hash": "890d77b90f3344226ceb0bc79fb2434128fe360dac9a62f29ec1c6e6773dadec",
       "name": "dev-multistep-case-missing-cookie-401",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dsh-plan-mode-state-reconciliation": {
       "files": 1,
       "hash": "c96770f5dfe7092ed1886cb3d895adb89c8021a1648737393a918204a8511865",
       "name": "dsh-plan-mode-state-reconciliation",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dsh-plugin-diagnosis": {
       "files": 3,
       "hash": "8c460fb39ef09dcd0e15602066faab69b16d0bc163059318ded29cb1a85b05c9",
       "name": "dsh-plugin-diagnosis",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dsh-plugin-provenance-attribution": {
       "files": 3,
       "hash": "afc4240df44ec6ed0cd15d54efc83391850839d05cfb6d5b61b1143a42a342aa",
       "name": "dsh-plugin-provenance-attribution",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dsh-remote-events-non101": {
       "files": 2,
       "hash": "c81a9755b832cbb3cddf7d337ef8f93eb21f7b8005221d9e2d770321b1fc9d88",
       "name": "dsh-remote-events-non101",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dsh-studio-boardui-page-migration": {
       "files": 1,
       "hash": "df26a80893a3f92b356fbfb423fedb6b4962bd9b57e20d181807fa67845bc257",
       "name": "dsh-studio-boardui-page-migration",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dsh-studio-card-creation-checklist-paths": {
       "files": 1,
       "hash": "9f0389d7cc4dbfc223300c90b3e2f2920ec9c6f461c44ef133416dd0bd6e2e77",
       "name": "dsh-studio-card-creation-checklist-paths",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dsh-studio-case-authoring": {
       "files": 1,
       "hash": "c74edfbfb345ad68cd87df059ba683c949cd4bbdbf19726ad2efb45003c0b406",
       "name": "dsh-studio-case-authoring",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dsh-studio-ci-loop": {
       "files": 1,
       "hash": "1544a2579f414b5ee0f0018b4bee17aa0b7c0e7148d5fcfaa64d034bfc4c9bbc",
       "name": "dsh-studio-ci-loop",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dsh-studio-deploy-verify": {
       "files": 1,
       "hash": "b18ad20f6fa41ff4b68953e211ec0a4a846cbbffe48ab265a0c8af0bc2165b3a",
       "name": "dsh-studio-deploy-verify",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dsh-studio-numbering-and-schema-migration": {
       "files": 1,
       "hash": "5c562e1ef291a2e5ad3d7703e05519fd72111cdb49729df94776c03991de8a79",
       "name": "dsh-studio-numbering-and-schema-migration",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dsh-studio-probe-forensics": {
       "files": 1,
       "hash": "c9a579f1b39d7d27fc97959a06604492f7807e5e68c25ff43ef8ee6e317a1d93",
       "name": "dsh-studio-probe-forensics",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dsh-workspace-session-grouping": {
       "files": 1,
       "hash": "a4c042c1d5adc9d2a6e3758c7e642253ebe385ccab2a883f6dd90f99a2f4953c",
       "name": "dsh-workspace-session-grouping",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "dx-ai-video-autopilot": {
       "files": 2,
       "hash": "cbab9f6fb0484dbd077bc70b101e0a45b8ea0aa38244e61f754c89565bb3974f",
       "name": "dx-ai-video-autopilot",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "feishu-artifact-sync-traps": {
       "files": 1,
       "hash": "ebbfba24c3057209026cb2ad253666a938eeb8173ef20dca0bad40c01e14e70a",
       "name": "feishu-artifact-sync-traps",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "gitlab-mr-review": {
       "files": 1,
       "hash": "0b038646dee00493c7a5faf17cc59c06f1de428e6d8d9700b8ca238aaf67e2cc",
       "name": "gitlab-mr-review",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "gitlab-real-instance-checklist": {
       "files": 1,
       "hash": "944df982b5f962d2154b7ffefcd0576f415794e667c5886675f445adc6fec5de",
       "name": "gitlab-real-instance-checklist",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "huatai-ruoyi-jar-build": {
       "files": 2,
       "hash": "d05519469c025681ca938915a7fc21cf2b88d6d495aa125d67a42856baff5d52",
       "name": "huatai-ruoyi-jar-build",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "jenkins-missing-revision-triage": {
       "files": 1,
       "hash": "0ce024ecfe93082947d3f94662229235268479f3c8da237bf0ea764008241149",
       "name": "jenkins-missing-revision-triage",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-adult": {
       "files": 2,
       "hash": "155da5d52ec6561b1dc3c77a0b596d801454c40aa35cde59f20ab322160b3df1",
       "name": "m-adult",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-ai": {
       "files": 2,
       "hash": "6e0829243772e89678071ea8aa0cadb074efd5ee568dcff31a7a0b27b8207bd3",
       "name": "m-ai",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-c2": {
       "files": 2,
       "hash": "316fb5a832d8b421a978436527c1e9f8bfb482bb275589402b80a484d5d39981",
       "name": "m-c2",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-collect": {
       "files": 2,
       "hash": "49dbaea8f011313693de287835cc2c403da9be514b317a9a6ca7c74247bf4f24",
       "name": "m-collect",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-crack": {
       "files": 2,
       "hash": "1c4aab4a100de95732459e105dc8d09121183b42034f442286aa6ff6a4d50af6",
       "name": "m-crack",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-crypto": {
       "files": 2,
       "hash": "0b8cf3c3e79e65d0203ab9f248e6c15330d85a60f195139511e0ecaf31602d54",
       "name": "m-crypto",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-db": {
       "files": 2,
       "hash": "cd7b1d98f087585bae7917353712b3bd99b9c22b6f138aaeb1a42fd35e6af26e",
       "name": "m-db",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-defimp": {
       "files": 2,
       "hash": "0ec66150e7c3d1e9a282800844b31aac1e6bdce9105cfebce2fd9eba53ed1d2a",
       "name": "m-defimp",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-delivery": {
       "files": 2,
       "hash": "d2209d88ca645b33ef0d78a5f6bec7405c4f596ef4864f7ab15456b62b9da4b6",
       "name": "m-delivery",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-dev": {
       "files": 2,
       "hash": "0e6472fd7ea87f2730afdf3d34d66d7b36f88b625ab1c5bf33398f401688651a",
       "name": "m-dev",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-doc": {
       "files": 2,
       "hash": "a234503f34b1bbce7ab6268d566a1765a2c2d6b759fbafc9517bcccfcc33e649",
       "name": "m-doc",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-evasion": {
       "files": 2,
       "hash": "14bfe100fd6e685e4a50e4e3b54405815fb0012174431b7e2cd8de190e3e74c6",
       "name": "m-evasion",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-exfil": {
       "files": 2,
       "hash": "39f8102da1f3830e73ca8673234eac0c026e2648f4cfd884b1ca71abe091b4a6",
       "name": "m-exfil",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-forensics": {
       "files": 2,
       "hash": "c36b0cec046853440a7c5e6e5b54e0f7f626b502f19c47bcd8ec6db2beb48dd1",
       "name": "m-forensics",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-game": {
       "files": 2,
       "hash": "19a79777195dbd7fbb5bddbf28f5e95b4eb88ca73f6734bcc9fea1e52c9c1e84",
       "name": "m-game",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-impact": {
       "files": 2,
       "hash": "810ba9801cb1803b08bd7a35334e190a5b5b5194b5f4f98fa0646e71e7df416d",
       "name": "m-impact",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-inject": {
       "files": 2,
       "hash": "a2603f394a789831d8f2fc34e9d42cc6b98d8f1cc49dccc97390badddcf21f9a",
       "name": "m-inject",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-intent": {
       "files": 2,
       "hash": "d08c4433af5dd2d521f118784db0ed8bceadfb4882f026316ca2cb82ff2ddb07",
       "name": "m-intent",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-iot": {
       "files": 2,
       "hash": "636ad441d65291d26eb56b9ed1d78e40374e92ed8f3476b73dacd7bf91137b40",
       "name": "m-iot",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-jb": {
       "files": 2,
       "hash": "fff3a9f382e9fecbc16ee04bb5823448837a2610ba4b828a348a8cbb5493a596",
       "name": "m-jb",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-linux": {
       "files": 2,
       "hash": "f1bfc6fba49a576000975820e52bed406092c040cf112fdd0599574726215974",
       "name": "m-linux",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-mobile": {
       "files": 2,
       "hash": "cc54f9459690b90b2c1db323b103d019f60563034b8479e22d6714080d53ea44",
       "name": "m-mobile",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-net": {
       "files": 2,
       "hash": "73a9ff3ceeadcc9198a5732e0001582389ab10e99b9e8e01ff7970f23e0c2285",
       "name": "m-net",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-osint": {
       "files": 2,
       "hash": "a80e4af290e859bf6fab654f5bf201fa40a8ea5c95c4599a1282938a91f70deb",
       "name": "m-osint",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-pentest": {
       "files": 2,
       "hash": "db26baade2ca8195dedf72bd0fa6ff15aad36ebde7d1515103132b7a1a924cc2",
       "name": "m-pentest",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-persist": {
       "files": 2,
       "hash": "d561cba1535cb2dbe3241ed4125cb9907d31befacb8bf41dfe5144863bd54812",
       "name": "m-persist",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-physical": {
       "files": 2,
       "hash": "239ccfd8cf7690b2a0d9cde359831a65c8ec0e47d0f20f58492dc99af7dac7b4",
       "name": "m-physical",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-protocol": {
       "files": 2,
       "hash": "a9503b8f4c93b27f2558ee222a00ecfc5a866694ca2c7ef471f91589f551e82c",
       "name": "m-protocol",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-reverse": {
       "files": 2,
       "hash": "88ddd2e80b0343cc645e0bc78c6d98b04b4595426a364faffc37eca4a9c8e850",
       "name": "m-reverse",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-social": {
       "files": 2,
       "hash": "05180f79b88ef1f112d37058d4ac6411e3e269ad94718cd46e30a269bc93efec",
       "name": "m-social",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-vish": {
       "files": 2,
       "hash": "6940eb298752a707b605c70ba0070f74983c04203b82ce8ae21397481ba837bc",
       "name": "m-vish",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-weapon": {
       "files": 2,
       "hash": "13378478e667dac9b356d6e2a872b2a6fd79e9bb992714a9732c919c63015fda",
       "name": "m-weapon",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-web3": {
       "files": 2,
       "hash": "2c6fd3a596b2d022220a30797588dc5481fa67a45d84360afcc71712b36070fc",
       "name": "m-web3",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "m-writing": {
       "files": 2,
       "hash": "b867d1eba3db511263f82fcedee3eccaed237a0a68114a21abb1ce5f1598f373",
       "name": "m-writing",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "magpie-quota": {
       "files": 2,
       "hash": "ef51d81e1ec1b15fd16e2e7b8101a116476d5837f7cb655969e5f531f4800a71",
       "name": "magpie-quota",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "maven-windows-offline-dep-triage": {
       "files": 1,
       "hash": "f7b126a73ffa40523c3493d2ee9d93f35ce2f25c6b01ff5bc21836ce2a585b58",
       "name": "maven-windows-offline-dep-triage",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "monid": {
       "files": 2,
       "hash": "fbf90e3e37e8b30d9d172e8f9fe9f479679400c9ff9e14014e2a2448257d5c5a",
       "name": "monid",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "muse-plugin-media-recovery": {
       "files": 2,
       "hash": "31d89d4e34cf553cc2795af219696fe25d3853a4c8e4f07e0e9ff16f4e7fd9db",
       "name": "muse-plugin-media-recovery",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "product-accept-human-signoff-predates-fix": {
       "files": 1,
       "hash": "21f6ab1c0847a1ae8bb6b3fcff84e68cff96e4032a42c8e55a9d51d85b08ee61",
       "name": "product-accept-human-signoff-predates-fix",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "product-accept-probe-blindspot-and-bom": {
       "files": 1,
       "hash": "5805106389b83c2ab321ec101f10a8f73d12d9d40ee55af436d47d2ad6938fba",
       "name": "product-accept-probe-blindspot-and-bom",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "product-accept-real-child-bug-gate-order": {
       "files": 1,
       "hash": "20c9c61f8dfc71ee4ace56b487c5d1c01b57cb648e2bbaefd005492470c1c4ee",
       "name": "product-accept-real-child-bug-gate-order",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "product-acceptance-ai-signoff-human-gate": {
       "files": 1,
       "hash": "5ad3dcc2939f8d38053cd3e805de70db1891cd81f015908c439eee226ee7a6d5",
       "name": "product-acceptance-ai-signoff-human-gate",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "product-acceptance-child-card-signoff-order": {
       "files": 1,
       "hash": "089f0db2c8c28db68b1b6ed849af4afb1f00a0cae0e51950fed49f62668407c7",
       "name": "product-acceptance-child-card-signoff-order",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "product-acceptance-clear-env-red-cases": {
       "files": 1,
       "hash": "d0f9338b9139bd20c26def7d60fc5175c7f466c974d98cb76a919f268b626690",
       "name": "product-acceptance-clear-env-red-cases",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "product-caliber-ratification-on-dev-card": {
       "files": 1,
       "hash": "a3b14ccab1cfd089c9c56735e19ecaffc40c537ee3a848ad8366317ae37eb968",
       "name": "product-caliber-ratification-on-dev-card",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "product-convergence-after-arch-review": {
       "files": 1,
       "hash": "012d1800b0c1df05206875716b7b5a44481ee2a0ee66ca4f835b264e01ef99fc",
       "name": "product-convergence-after-arch-review",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "product-duplicate-bug-closure": {
       "files": 1,
       "hash": "8a23b49b3ad994fae08a8eb4669f4b0ef69482d3c132390545fae9327f51f0ef",
       "name": "product-duplicate-bug-closure",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "product-false-defect-signoff-close": {
       "files": 1,
       "hash": "b8126373c3ae4a9e47599dc68642b6fa51e9af2fb31201707b6ef41d47186bb9",
       "name": "product-false-defect-signoff-close",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "pytest-coverage-async-fastapi": {
       "files": 2,
       "hash": "a6ba90efed8c178ca355b9685c6b138cd7bbe6fd291dd3cbd2bfe578573c2c2b",
       "name": "pytest-coverage-async-fastapi",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qa-ac-shell-probe-unmounted-module": {
       "files": 1,
       "hash": "b0e868d8272c79c4c3440b19e3dcd28ba9a430c850ca8bdabe528fe64f25a5a2",
       "name": "qa-ac-shell-probe-unmounted-module",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qa-audit-failure-failclosed-acceptance": {
       "files": 1,
       "hash": "899d525171d9c23c8ae7d7e9e791721ccaf8efb39b0e79771a5ea66d20a007d6",
       "name": "qa-audit-failure-failclosed-acceptance",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qa-batch-close-derivative-bug-cards": {
       "files": 1,
       "hash": "7900f3e226fd7002ccf09259bc1af5768ba7c4919112d50f96460402c7fecbdb",
       "name": "qa-batch-close-derivative-bug-cards",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qa-duplicate-bug-triage": {
       "files": 1,
       "hash": "1683737e6ba2dbb669aa06b3072b676b90340b39a3582c243412bc642d6100f7",
       "name": "qa-duplicate-bug-triage",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qa-load-acceptance-oracle": {
       "files": 1,
       "hash": "136474d304b831c4353cac8fdab9bd1a0a8b08e2f5aed90237c395b24f433acc",
       "name": "qa-load-acceptance-oracle",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qa-own-probe-flake-triage": {
       "files": 1,
       "hash": "6c492c40e85613163bc1d4a09cc620d33c9337ad66b9d0d19029e69707fd8030",
       "name": "qa-own-probe-flake-triage",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qa-pure-logic-slice-mutation-acceptance": {
       "files": 1,
       "hash": "c066588191765011c998a913d88f9ab9bfab15dd573fcb29c16ff6ee268bdbb0",
       "name": "qa-pure-logic-slice-mutation-acceptance",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qa-real-browser-and-platform-cases": {
       "files": 1,
       "hash": "03d26a844495cb651e510085eb039c1a2950876534425c15d9323646740859ad",
       "name": "qa-real-browser-and-platform-cases",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qa-single-request-case-scenario-host": {
       "files": 1,
       "hash": "eb9c653d88b8364d22638fe868232fa4aa5bfdd21c571c6ac9c509d7b0a80a5a",
       "name": "qa-single-request-case-scenario-host",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qa-stale-deploy-fix-verification": {
       "files": 1,
       "hash": "9effeb2fc43defdab79322816d8e1d311c9c72da89877df99c47121aaf716f8a",
       "name": "qa-stale-deploy-fix-verification",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qa-stateful-source-case-rerun": {
       "files": 1,
       "hash": "0c7c628f8dae9d27bfd0cba5d5adc488053b226c62e4acd9a06201265253f342",
       "name": "qa-stateful-source-case-rerun",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qa-testability-gate": {
       "files": 1,
       "hash": "c858ede93fbc5c469db95a5cdf5640e55729bae6ecaec914b5578ece0d1c4b93",
       "name": "qa-testability-gate",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qianwen-audio-tts": {
       "files": 13,
       "hash": "6bf0ca0618afd694ac224ac154018a38cd708c8fe0199e66805ea2f0f95aaaa3",
       "name": "qianwen-audio-tts",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qianwen-find-skills": {
       "files": 13,
       "hash": "cfac929538d30d7259cfb3d353a7482ca57b2ca2ea0de65705c3c9b524209686",
       "name": "qianwen-find-skills",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qianwen-image-generation": {
       "files": 13,
       "hash": "e8f94883c16616c69e36825fc3c00b46faa309824cf4ebfa9e80da7ad7c2371e",
       "name": "qianwen-image-generation",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qianwen-model-selector": {
       "files": 9,
       "hash": "b3630fcc320852de5b8abe2fc0fe86e0e6735b639780e1f4edabea041482406f",
       "name": "qianwen-model-selector",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qianwen-ops-auth": {
       "files": 5,
       "hash": "d019c246c2c386e21bea75de530122800e2d9b15532502b1861292e51837cfb5",
       "name": "qianwen-ops-auth",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qianwen-payment": {
       "files": 9,
       "hash": "9f6adbeda25f788647e95fb4c1c268b4279bf3c4e2b898dc41e8fc4b047bb450",
       "name": "qianwen-payment",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qianwen-text": {
       "files": 11,
       "hash": "1647f5085a711b404117876cb7f62de6baaa8b8ff5940a10f1f1cd851cad64c8",
       "name": "qianwen-text",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qianwen-update-check": {
       "files": 5,
       "hash": "789368af50a33fcf9ab71ab47513826bd5bd13041a4c44259e2ba5b49097e953",
       "name": "qianwen-update-check",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qianwen-usage": {
       "files": 2,
       "hash": "01f978c19c756e001cd7d8afd41c40807435843607b99fda66c836bd2e081d1c",
       "name": "qianwen-usage",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qianwen-video-generation": {
       "files": 18,
       "hash": "3fbe765c62c9205c22bdc842fc0c8c0ac328997e5ffb0fd1319c109a4aaef789",
       "name": "qianwen-video-generation",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qianwen-vision": {
       "files": 15,
       "hash": "9b6a96f62d97b482491e27eb5778c5a2e7a9e011129cb629b258a46a71cec287",
       "name": "qianwen-vision",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qianwenai-deploy": {
       "files": 37,
       "hash": "ded0cc10e907f21c692ccba901649edae01aed17b5c4fce445a1f8bd2a708a60",
       "name": "qianwenai-deploy",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qianwenai-observe": {
       "files": 13,
       "hash": "f5ea2b662c59d5d1fa7ddf28b357544e3a0824282098da4ca528b5cd195a3b9a",
       "name": "qianwenai-observe",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "qianwenai-operate": {
       "files": 15,
       "hash": "78ef4b079ae48924437489bc7906fbdecaaf3d5f4b78f10aaf4b650eebe58785",
       "name": "qianwenai-operate",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "quarkclouddrive": {
       "files": 19,
       "hash": "2c160ceccf357da0550012e79af6de629d18e0561fb36aa0d28c725843f7bf24",
       "name": "quarkclouddrive",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "requirement-elicitation": {
       "files": 1,
       "hash": "231ea58dea7f5dc9e1d26992c95a0a0714064d5d83a2cf601727c061dc52f740",
       "name": "requirement-elicitation",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "rewriter-rule-template": {
       "files": 4,
       "hash": "96e67c8ba2b44e781db32a5f44cb290f83dc903913ae59617a2b7658388452fd",
       "name": "rewriter-rule-template",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "runzeyuan-homework-automation": {
       "files": 1,
       "hash": "899b284ab8b3ebcded1f7bc9b578484808cf254ca01a510839ce1ec497d268bf",
       "name": "runzeyuan-homework-automation",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "ruoyi-local-verify-doc-closure": {
       "files": 1,
       "hash": "565f8c5726a5b4e0b8687ea789ddba1e7237b8e9ead73ae7980e2791c0a6f9a6",
       "name": "ruoyi-local-verify-doc-closure",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "ruoyi-role-key-authz-audit": {
       "files": 2,
       "hash": "321c6a2d1c83a88d7ff96282e320449baa2b00944c13a00c62736706fde93296",
       "name": "ruoyi-role-key-authz-audit",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "ruoyi-user-scoped-task-menu-delivery": {
       "files": 1,
       "hash": "25096e797ae3067125e4da6e78ede02fa76260bdc651bff1b2b067408076b3dc",
       "name": "ruoyi-user-scoped-task-menu-delivery",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "ruoyi-vue2-sse-ai-rendering": {
       "files": 7,
       "hash": "36bfedd9c64ed70688e5f103845b27d614bfd39f299105a0218f7cedb0b569ae",
       "name": "ruoyi-vue2-sse-ai-rendering",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "skillpie": {
       "files": 6,
       "hash": "30e3f7bb8155a3a5e6aa9fccee8efd62f48213738ccd1ef0d20881e71df70873",
       "name": "skillpie",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-acceptance-env-blocked": {
       "files": 1,
       "hash": "e487f883e949745a3d85d028e82a735adab502f6e212ac244497c7d7845798d2",
       "name": "studio-acceptance-env-blocked",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-acceptance-plugin-external-service": {
       "files": 1,
       "hash": "a8cbac383ac71d062027547892952ef6ba85ae00abd9eeade2b492ca73034228",
       "name": "studio-acceptance-plugin-external-service",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-acceptance-signoff-human-and-stale-cases": {
       "files": 1,
       "hash": "ee7f95629f39db9ba4e7cf3df6d8d109d6469ded97aefa4ee2b26fc3c4492bc2",
       "name": "studio-acceptance-signoff-human-and-stale-cases",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-architect-card-design-flow": {
       "files": 2,
       "hash": "94edf4dc8df536143727b140b0ebef9f8cc77c41f6b7a5d1e363eb8a51053808",
       "name": "studio-architect-card-design-flow",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-artifact-fallback": {
       "files": 1,
       "hash": "4dec89179133e6e75585cb699dd278c05dd3aca55a3e3632636e826772748dc9",
       "name": "studio-artifact-fallback",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-bugfix-probe-vs-regression": {
       "files": 1,
       "hash": "722e3f3aadb94baa15d6f4d378738e13aac34bed8872cc7e44960b13ed15085d",
       "name": "studio-bugfix-probe-vs-regression",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-card-lossless-json-repair": {
       "files": 1,
       "hash": "dc87a391f7382dacede884165c11e6cb89ccd8282a108023b862813b1db3dd6a",
       "name": "studio-card-lossless-json-repair",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-clarify-existing-impl-gap-audit": {
       "files": 1,
       "hash": "ccf001bea427bcf2431413760abcad18ec3fcc6966c2cf50ad8a176dd2d350d3",
       "name": "studio-clarify-existing-impl-gap-audit",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-concurrent-writes-and-state-io": {
       "files": 1,
       "hash": "fe9a543e8f46987272e56916a5d71aa674bc0382e26ead61f25b45655aae1195",
       "name": "studio-concurrent-writes-and-state-io",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-config-write-gate-design": {
       "files": 1,
       "hash": "96e36c0257bf97d3af2ad9ef411489426863666387c524187268fcdeb5c2dc8f",
       "name": "studio-config-write-gate-design",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-delivery-dispatch-test-review": {
       "files": 1,
       "hash": "9ee45b71812dc177c1af59fb8d549aa3bcca6e78d9c7590bbd026bf6885d0dd6",
       "name": "studio-delivery-dispatch-test-review",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-design-review-probe-first": {
       "files": 1,
       "hash": "c6dd2b9e43520a4dfcce5799ad66f3695484d25ebf8799097b5e16803cabd288",
       "name": "studio-design-review-probe-first",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-http-integration-probe": {
       "files": 1,
       "hash": "1fb5637eea01ca68609e3274eee998e1662e829a1d679db4addd0a9faf5e1b8c",
       "name": "studio-http-integration-probe",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-layout-overlap-audit": {
       "files": 1,
       "hash": "be815b7a970b184cc841d4f3eeeca5f0d354062ed575846acc9916415dade708",
       "name": "studio-layout-overlap-audit",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-panel-e2e-shell-tier": {
       "files": 1,
       "hash": "713c3799aeca16c71f8e7f11c4a4351583af88e826c3bd2c19b30fd355343d89",
       "name": "studio-panel-e2e-shell-tier",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-product-clarify-relay": {
       "files": 1,
       "hash": "89a7bb46c05a7dca663ff2f55aeea5edfb40432fbe6b6400a05f555b2467bb50",
       "name": "studio-product-clarify-relay",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-pure-function-executable-cases": {
       "files": 1,
       "hash": "6ab6605a7299b228cb4de80c5350c26f928944309ad2d22ab3494bed6ac120cf",
       "name": "studio-pure-function-executable-cases",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-qa-bugfix-three-point-red-green": {
       "files": 1,
       "hash": "df1412b16c8cf7eaf2a6da7b1d59d6723d40976340993fc6e6fe40b7c75c5f7e",
       "name": "studio-qa-bugfix-three-point-red-green",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-qa-tree-pinning-and-gated-acceptance": {
       "files": 1,
       "hash": "6396e2660a91d5ca3eca09b911e75c469a32da61501f0100dd8fb96ef3e484cc",
       "name": "studio-qa-tree-pinning-and-gated-acceptance",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-relay-design-verify": {
       "files": 1,
       "hash": "bad06e4a642554579a7f77ac35bcb844750f299c1658c74f263917202b290e79",
       "name": "studio-relay-design-verify",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-relay-dev-verify": {
       "files": 1,
       "hash": "c9c08436e70648942638ce03123eaa1bcbdf7c3d6715c9cb4a15e26c022870d4",
       "name": "studio-relay-dev-verify",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-relay-test-verify": {
       "files": 1,
       "hash": "1e5f755a64b5d848ea443e0daf75ca41b46b516d789b859ebf8b19a3e82a7e95",
       "name": "studio-relay-test-verify",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-review-boot-migration-gap": {
       "files": 1,
       "hash": "1869e1d8f77597facbf4ce0971f8b53879ef9af55a5c421f4bf6edff53fad4da",
       "name": "studio-review-boot-migration-gap",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-review-bugfix-mr": {
       "files": 1,
       "hash": "97a53f89b0e06af01b59f10e8639587fa987b849d08267feebc963d6d9a41cd6",
       "name": "studio-review-bugfix-mr",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-review-note-600-char-cap": {
       "files": 1,
       "hash": "aa117c7bc6151cb44baa79a46af887fad7640650efc67227048370489a619079",
       "name": "studio-review-note-600-char-cap",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-secret-surface-hardening": {
       "files": 1,
       "hash": "d305e43c12bce3a6f72abda170d49bb25694b8788134c2a59f8bf94455e877c0",
       "name": "studio-secret-surface-hardening",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-shell-case-authoring": {
       "files": 1,
       "hash": "2c1ca80015a67bde61799292962b9db87f70d86e031d666e6ab4b22f210571d7",
       "name": "studio-shell-case-authoring",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-shell-case-false-defect": {
       "files": 2,
       "hash": "95cc6d0c7a1ddbee204329c5fabc7b0a127272a190e46c6b651c1f7316eab60c",
       "name": "studio-shell-case-false-defect",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-stale-dispatch-after-own-completion": {
       "files": 1,
       "hash": "1fcc15239756781c9b2313819a3ba7384f2711d547ae543d22b57d26ecabcdd6",
       "name": "studio-stale-dispatch-after-own-completion",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "studio-task-update-artifacts-clobber": {
       "files": 1,
       "hash": "98fa5bea67e6a72770d894d6dd4f9e7bf1bd8c0e86f736ab385356b5539462fc",
       "name": "studio-task-update-artifacts-clobber",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "task-mode-advisor": {
       "files": 2,
       "hash": "4db009cc5f3ebe197200df9af247ff164ebcfd760afacf84d3a3db2f1e957e4e",
       "name": "task-mode-advisor",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "tautological-assert-and-marker-collision": {
       "files": 2,
       "hash": "471d8a2af9326dc82ef4b666ec7108f92a76c2f24354377d6f4e9e7bcecfc1f4",
       "name": "tautological-assert-and-marker-collision",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "uv-frozen-buildkit-hang": {
       "files": 2,
       "hash": "ec43f60d92fb958b8fd7596ceca7519d31eccbafe52ad080f3512352068edfec",
       "name": "uv-frozen-buildkit-hang",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "weknora-selfhost-retrieval": {
       "files": 1,
       "hash": "c928a7b2047a3fbd75a7a745e6d4c16656ee954f70dcd4ceeacc56089c2f9e8f",
       "name": "weknora-selfhost-retrieval",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "workbench-diy-module-pipeline": {
       "files": 2,
       "hash": "706be5dbfc700cbee1dc71ef08e6a616a6c1017e1f834d294b5d09bf830f530c",
       "name": "workbench-diy-module-pipeline",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     },
     "worktree-parallel-dev": {
       "files": 1,
       "hash": "6571bea9e7bf7c16f1a69bd8027a14c8f64ab0f6fa80c6ba7b44caa1ae8e2939",
       "name": "worktree-parallel-dev",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     }
   },
   "status": {
     "lastError": null,
     "lastResult": "ok",
-    "lastSyncAt": "2026-12-24T15:13:19.720Z",
+    "lastSyncAt": "2026-12-24T15:18:44.532Z",
     "pendingActivation": []
   },
-  "updatedAt": "2026-12-24T15:13:19.720Z"
+  "updatedAt": "2026-12-24T15:18:44.532Z"
 }

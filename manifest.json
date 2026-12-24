@@ -4,13 +4,13 @@
       "arch": "x64",
       "dshVersion": "0.3.0-rc.5",
       "id": "dev-af93a810ab525e80",
-      "lastCommit": "8e7be44ed5cdfc495f676520ff19b4de5504d14f",
+      "lastCommit": "de171a3be3c667e3803313c4d7ae5621a59d5074",
       "lastResult": "ok",
-      "lastSyncAt": "2026-12-24T15:13:19.720Z",
+      "lastSyncAt": "2026-12-24T15:18:44.532Z",
       "name": "wanghuayu",
       "platform": "win32",
       "pluginVersion": "0.3.2",
-      "updatedAt": "2026-12-24T15:13:19.720Z"
+      "updatedAt": "2026-12-24T15:18:44.532Z"
     }
   ],
   "generator": {
@@ -24,5 +24,5 @@
     }
   },
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24T15:13:19.720Z"
+  "updatedAt": "2026-12-24T15:18:44.532Z"
 }
